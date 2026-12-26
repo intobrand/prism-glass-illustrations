@@ -1,8 +1,5 @@
-# Prism Glass Illustrations asset guide
+# Prism Glass Illustrations
 
-30 paired isometric SVG illustrations for light and dark surfaces. See the [asset manifest](../assets/manifest.json) for file names and the [specification](../spec.json) for design values.
+[Preview the collection](https://intobrand.design/illustrations/prism-glass) · [Download all 30 designs](https://intobrand.design/prism-glass-illustrations.zip)
 
-- [assets/illustrations/light/](../assets/illustrations/light/) — 30 files
-- [assets/illustrations/dark/](../assets/illustrations/dark/) — 30 files
-
-[Style skill](../SKILL.md) · [License](../LICENSE.txt)
+The download has its own manifest.json inside the assets folder. The installed [Skill](../SKILL.md) uses [its own index](../skill-resources.json).

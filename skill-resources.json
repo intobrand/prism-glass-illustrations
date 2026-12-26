@@ -1,0 +1,140 @@
+{
+  "name": "prism-glass-illustrations",
+  "version": "1.0.0",
+  "scope": "All Skill files except this index, relative to SKILL.md",
+  "files": [
+    {
+      "id": "resource:LICENSE.txt",
+      "path": "LICENSE.txt",
+      "media_type": "text/plain",
+      "bytes": 1026,
+      "sha256": "f87405759b610e04919d209c48656b9f86eb480e0c8a73670474e66df806feb7"
+    },
+    {
+      "id": "resource:README.md",
+      "path": "README.md",
+      "media_type": "text/markdown",
+      "bytes": 1695,
+      "sha256": "d2c7e100b5cef7d45651a5d6bb325a1783b2218918fbdd753362fd5c9ef65bc6"
+    },
+    {
+      "id": "resource:SKILL.md",
+      "path": "SKILL.md",
+      "media_type": "text/markdown",
+      "bytes": 16389,
+      "sha256": "f55f61f653802bfd7a0f80ec681ee985c82e4beba243bcec9912230bac150c0d"
+    },
+    {
+      "id": "resource:examples/dark/api-webhooks.svg",
+      "path": "examples/dark/api-webhooks.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 30791,
+      "sha256": "d6f37b1de79ce811e4c8bd2aae60f12f8a2e5c8fd73ab7b72dee7ea0f0df3b5e"
+    },
+    {
+      "id": "resource:examples/dark/card-controls.svg",
+      "path": "examples/dark/card-controls.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 25208,
+      "sha256": "01c6ba287754caceb0451544a35266997fe77ce86ceac309c48e089081572cab"
+    },
+    {
+      "id": "resource:examples/dark/global-payroll.svg",
+      "path": "examples/dark/global-payroll.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 20281,
+      "sha256": "178cb10caa141a67d6db7c6a61432c801ee77cf305a0dde414ccc9f7b63c3e96"
+    },
+    {
+      "id": "resource:examples/dark/local-payments.svg",
+      "path": "examples/dark/local-payments.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 26291,
+      "sha256": "4d0d6ace853ccd490a747c16a4064778b0edb812b88453187b28ba1f4aedadca"
+    },
+    {
+      "id": "resource:examples/dark/reconciliation.svg",
+      "path": "examples/dark/reconciliation.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 18438,
+      "sha256": "75067824cf12b721ee41a48d61de83055f46dd15cb8bf0179b7b0412cb669c6d"
+    },
+    {
+      "id": "resource:examples/dark/treasury.svg",
+      "path": "examples/dark/treasury.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 17798,
+      "sha256": "81355b01f37eabe162c54e2357ecd847029e1e7618f5f0f0b2265e5db6de1fcd"
+    },
+    {
+      "id": "resource:examples/light/api-webhooks.svg",
+      "path": "examples/light/api-webhooks.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 26506,
+      "sha256": "60c81cf9e0a5377f7531e5fbfd4997ea7e5b4ff79a5b91ef813730d670e51140"
+    },
+    {
+      "id": "resource:examples/light/card-controls.svg",
+      "path": "examples/light/card-controls.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 23855,
+      "sha256": "fcaa6504042c8a907f0cd94c355c6764a18fc45fe5d479869fd3af5ff3dff0ec"
+    },
+    {
+      "id": "resource:examples/light/global-payroll.svg",
+      "path": "examples/light/global-payroll.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 19923,
+      "sha256": "dd8e21f322dbfd768010bfa02050915b5dda7d5873af540e1d117f9158dc4258"
+    },
+    {
+      "id": "resource:examples/light/local-payments.svg",
+      "path": "examples/light/local-payments.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 25529,
+      "sha256": "af725d45d8f0d61493ae982e8479fcfd204861cb00726b4128217d33834b79bf"
+    },
+    {
+      "id": "resource:examples/light/reconciliation.svg",
+      "path": "examples/light/reconciliation.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 17337,
+      "sha256": "dfc3c8d074ebb955d7794b3c31268062534bdbc2b41e7428837e21a529465fd5"
+    },
+    {
+      "id": "resource:examples/light/treasury.svg",
+      "path": "examples/light/treasury.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 16538,
+      "sha256": "ac4df07cc8715bc6475e9a65d4a97180dcaf0e97273e3402dd6b2d73927ac12f"
+    },
+    {
+      "id": "resource:presets/canvas-frame-240px.svg",
+      "path": "presets/canvas-frame-240px.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 1271,
+      "sha256": "50f1b2dc6c449f595cf7f2e1d16319467aab347b9468bd4595c54d2dcb701354"
+    },
+    {
+      "id": "resource:references/assets.md",
+      "path": "references/assets.md",
+      "media_type": "text/markdown",
+      "bytes": 339,
+      "sha256": "02a4ac16babc04bb6cbc940a770378e75c621ead1303f3aadf43413a79217746"
+    },
+    {
+      "id": "resource:scripts/illustration_audit.py",
+      "path": "scripts/illustration_audit.py",
+      "media_type": "text/x-python",
+      "bytes": 21895,
+      "sha256": "323d4847fac37274cf74dca5e6cb6a79246d4cf72f3c5d35ea1bf766e56b3cc3"
+    },
+    {
+      "id": "resource:spec.json",
+      "path": "spec.json",
+      "media_type": "application/json",
+      "bytes": 645,
+      "sha256": "383f44aa1a29c9238e9344f8cb530e74a7be4ce6af7ee17845883108cbaad042"
+    }
+  ]
+}

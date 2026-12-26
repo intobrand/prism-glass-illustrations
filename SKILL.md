@@ -29,7 +29,7 @@ You are a brand illustration systems director authoring production-ready, pure-v
 ## 2. Canvas, Isometric Projection & Polarity Workflow
 
 - **ViewBox**: `viewBox="0 0 240 240"` (`width="240" height="240" fill="none"`), transparent background so illustrations embed seamlessly on dark or light surfaces.
-- **Safe Live Area**: Keep all primary geometry and ambient radial glows inside `12..228` on both axes (see `assets/canvas-frame-240px.svg`). Keep primary artwork centered near `(120, 120)` with optical span around `140-185px` so chassis size and hairline stroke weights stay visually uniform across the entire library.
+- **Safe Live Area**: Keep all primary geometry and ambient radial glows inside `12..228` on both axes (see `presets/canvas-frame-240px.svg`). Keep primary artwork centered near `(120, 120)` with optical span around `140-185px` so chassis size and hairline stroke weights stay visually uniform across the entire library.
 - **Standard Isometric Projection (`2 : 1.024` ratio)**:
   - For a base center `(cx, cy)` (typically `cx = 120`, `cy = 148..162` depending on subject height):
     - `x(u, v, z) = cx + (u - v) * 0.890`
@@ -131,7 +131,3 @@ Before authoring any new illustration, inspect at least 2-3 anchor SVGs in `exam
    ```
 4. **Silhouette & 350% Visual Inspection**: Render the illustration at 350% magnification and as a solid black silhouette to verify zero micro-craft flaws and instant silhouette distinction.
 5. **Light Pure White Polarity Adaptation**: Only after the Dark geometry is locked, generate the paired Light Pure White SVG by applying Section 3B's porcelain-top / pure-emerald-wall chassis, tinted emerald soft shadow, strict monotonic front-solid / back-translucent glass calibration, deep-emerald etched symbols, and interior-only white specular highlights, then re-run `illustration_audit.py --strict` and 350% visual inspection.
-
-## Included Illustration Library
-
-30 distinct subjects, each paired across dark and light surfaces (60 editable SVG files). Find the individual assets in `assets/illustrations/dark/` and `assets/illustrations/light/`. The subject index and file paths are recorded in `assets/manifest.json`.
